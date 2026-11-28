@@ -53,3 +53,9 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+# Input/Output files
+disassembler
+/binary_files/*
+/output_files/*
+/test_files/*
