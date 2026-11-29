@@ -4,7 +4,7 @@ import subprocess
 if __name__ == "__main__":
     files = os.listdir("./binary_files/")
     for file in files:
-        if file in [".gitkeep"]:
+        if file in ["NOTE.md"]:
             continue
         input_file = f"./binary_files/{file}"
         output_binary_file = f"./output_files/{file}"

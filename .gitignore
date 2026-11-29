@@ -56,6 +56,4 @@ dkms.conf
 
 # Input/Output files
 disassembler
-/binary_files/*
-/output_files/*
-/test_files/*
+/output_files/listing*
