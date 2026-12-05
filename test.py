@@ -9,7 +9,7 @@ if __name__ == "__main__":
         input_file = f"./binary_files/{file}"
         output_binary_file = f"./output_files/{file}"
         output_file = f"{output_binary_file}.asm"
-        subprocess.run(["./disassembler", input_file, output_file], check=False)
+        subprocess.run(["./build/decoder", input_file, output_file], check=False)
         subprocess.run(["nasm", "-o", output_binary_file, output_file], check=True)
         subprocess.run(["cmp", input_file, output_binary_file], check=True)
     print("OK!")

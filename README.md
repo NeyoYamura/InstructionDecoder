@@ -5,8 +5,14 @@ In this project I am attempting to learn more how CPU works by writing 8086 deco
 Decoder translates binary files into assemble file (.asm).
 
 # How to compile
+## Build CMAKE
 ```shell
-clang -Wall -Wextra -o disassembler disassembler.c
+cmake -B build
+```
+
+## Build exec
+```shell
+cmake --build build
 ```
 
 # How to test
